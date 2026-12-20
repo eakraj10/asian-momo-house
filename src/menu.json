@@ -1,0 +1,376 @@
+[
+ {
+  "id": "momos",
+  "title": "Momos",
+  "intro": "Nine pieces per plate, served with house chutney. Every style comes in veg or chicken.",
+  "items": [
+   {
+    "name": "Steamed Momo (Veg)",
+    "price": "$13.99",
+    "note": "Steamed",
+    "veg": true,
+    "photo": "veg-momo"
+   },
+   {
+    "name": "Steamed Chicken Momo",
+    "price": "$13.99",
+    "note": "Steamed",
+    "photo": "chicken-momo"
+   },
+   {
+    "name": "Fried Momo (Veg)",
+    "price": "$14.99",
+    "note": "Deep-fried",
+    "veg": true,
+    "photo": "veg-fried-momo"
+   },
+   {
+    "name": "Fried Chicken Momo",
+    "price": "$13.99",
+    "note": "Deep-fried",
+    "photo": "chicken-fried-momo"
+   },
+   {
+    "name": "Jhol Momo (Veg)",
+    "price": "$15.99",
+    "note": "Served in a warm, tangy broth",
+    "veg": true,
+    "photo": "veg-jhol-momo"
+   },
+   {
+    "name": "Jhol Chicken Momo",
+    "price": "$14.99",
+    "note": "Served in a warm, tangy broth",
+    "photo": "chicken-jhol-momo"
+   },
+   {
+    "name": "Chili Momo (Veg)",
+    "price": "$15.99",
+    "note": "Tossed in spicy chili sauce",
+    "veg": true,
+    "photo": "chili-momo"
+   },
+   {
+    "name": "Chili Chicken Momo",
+    "price": "$15.99",
+    "note": "Tossed in spicy chili sauce",
+    "photo": "chili-momo"
+   },
+   {
+    "name": "Kothey Momo (Veg)",
+    "price": "$15.99",
+    "note": "Pan-fried",
+    "veg": true,
+    "photo": "veg-kothey-momo"
+   },
+   {
+    "name": "Kothey Chicken Momo",
+    "price": "$15.99",
+    "note": "Pan-fried",
+    "photo": "chicken-kothey-momo"
+   }
+  ]
+ },
+ {
+  "id": "rolls",
+  "title": "Special rolls",
+  "intro": "",
+  "items": [
+   {
+    "name": "Paneer Roll",
+    "price": "$15.99"
+   },
+   {
+    "name": "Veg Roll",
+    "price": "$14.99"
+   },
+   {
+    "name": "Chicken Roll",
+    "price": "$15.99"
+   },
+   {
+    "name": "Egg Roll",
+    "price": "$15.99"
+   }
+  ]
+ },
+ {
+  "id": "thukpa",
+  "title": "Thukpa & noodle soup",
+  "intro": "Warm Himalayan noodle soups.",
+  "items": [
+   {
+    "name": "Veg Thukpa",
+    "price": "$14.99"
+   },
+   {
+    "name": "Chicken Thukpa",
+    "price": "$15.99"
+   },
+   {
+    "name": "Veg Wai Wai Soup",
+    "price": "$14.99"
+   },
+   {
+    "name": "Chicken Wai Wai Soup",
+    "price": "$15.99"
+   },
+   {
+    "name": "Veg Wai Wai with Momo",
+    "price": "$16.99"
+   },
+   {
+    "name": "Chicken Wai Wai with Momo",
+    "price": "$16.99"
+   }
+  ]
+ },
+ {
+  "id": "noodles",
+  "title": "Chow mein",
+  "intro": "Wok-tossed noodles.",
+  "items": [
+   {
+    "name": "Vegetable Chow Mein",
+    "price": "$14.99",
+    "veg": true,
+    "photo": "veg-chow-mein"
+   },
+   {
+    "name": "Schezwan Veg Chow Mein",
+    "price": "$14.99",
+    "note": "Spicy",
+    "veg": true,
+    "photo": "schezwan-veg-chowmein"
+   },
+   {
+    "name": "Chicken Chow Mein",
+    "price": "$15.99",
+    "photo": "chicken-chow-mein"
+   },
+   {
+    "name": "Egg Chow Mein",
+    "price": "$15.99",
+    "photo": "egg-chowmein"
+   },
+   {
+    "name": "Paneer Chow Mein",
+    "price": "$14.99"
+   }
+  ]
+ },
+ {
+  "id": "rice",
+  "title": "Fried rice",
+  "intro": "",
+  "items": [
+   {
+    "name": "Vegetable Fried Rice",
+    "price": "$14.99",
+    "veg": true,
+    "photo": "veg-fried-rice"
+   },
+   {
+    "name": "Chicken Fried Rice",
+    "price": "$15.99",
+    "photo": "chicken-fried-rice"
+   },
+   {
+    "name": "Egg Fried Rice",
+    "price": "$14.99",
+    "photo": "egg-fried-rice"
+   },
+   {
+    "name": "Schezwan Veg Fried Rice",
+    "price": "$14.99",
+    "note": "Spicy"
+   },
+   {
+    "name": "Paneer Veg Rice",
+    "price": "$14.99"
+   },
+   {
+    "name": "Steamed Rice",
+    "price": "$4.99"
+   }
+  ]
+ },
+ {
+  "id": "indo-chinese",
+  "title": "Indo-Chinese specials",
+  "intro": "",
+  "items": [
+   {
+    "name": "Paneer Chili",
+    "price": "$15.99",
+    "veg": true,
+    "photo": "paneer-chili"
+   },
+   {
+    "name": "Gobi Manchurian",
+    "price": "$15.99",
+    "note": "Crispy cauliflower",
+    "veg": true,
+    "photo": "gobi-manchurian"
+   },
+   {
+    "name": "Chicken Chili",
+    "price": "$15.99",
+    "photo": "chicken-chilli"
+   },
+   {
+    "name": "Chicken Sausage",
+    "price": "$6.99",
+    "note": "3 pieces",
+    "photo": "chicken-sausage"
+   },
+   {
+    "name": "Egg Omelette",
+    "price": "$14.99",
+    "photo": "egg-omelette"
+   },
+   {
+    "name": "Chicken Chili Sausage",
+    "price": "$15.99"
+   }
+  ]
+ },
+ {
+  "id": "combos",
+  "title": "Rice combos",
+  "intro": "",
+  "items": [
+   {
+    "name": "Chicken Chili with Rice",
+    "price": "$17.99",
+    "photo": "chicken-chili-with-rice"
+   },
+   {
+    "name": "Paneer Chili with Rice",
+    "price": "$17.99"
+   },
+   {
+    "name": "Gobi Manchurian with Rice",
+    "price": "$17.99"
+   }
+  ],
+  "hidden": true
+ },
+ {
+  "id": "chaat",
+  "title": "Chaat",
+  "intro": "Indian street-food snacks.",
+  "items": [
+   {
+    "name": "Pani Puri",
+    "price": "$10.99",
+    "note": "8 pieces"
+   },
+   {
+    "name": "Dahi Puri",
+    "price": "$10.99"
+   },
+   {
+    "name": "Dahi Papadi Chaat",
+    "price": "$12.99"
+   },
+   {
+    "name": "Samosa Chaat",
+    "price": "$11.99"
+   }
+  ]
+ },
+ {
+  "id": "trays",
+  "title": "Party trays",
+  "intro": "Great for parties and office lunches. Call us with questions about quantities.",
+  "items": [
+   {
+    "name": "Chicken Momo · Full",
+    "price": "$130.00",
+    "note": "110 pieces"
+   },
+   {
+    "name": "Chicken Chili Momo · Full",
+    "price": "$150.00"
+   },
+   {
+    "name": "Chicken Chili · Full",
+    "price": "$150.00"
+   },
+   {
+    "name": "Chicken Chow Mein · Full",
+    "price": "$140.00"
+   },
+   {
+    "name": "Chicken Fried Rice · Full",
+    "price": "$135.00"
+   },
+   {
+    "name": "Veg Momo · Full",
+    "price": "$120.00",
+    "note": "110 pieces"
+   },
+   {
+    "name": "Veg Chow Mein · Full",
+    "price": "$130.00"
+   },
+   {
+    "name": "Veg Chow Mein · Half",
+    "price": "$70.00"
+   },
+   {
+    "name": "Veg Fried Rice · Full",
+    "price": "$130.00"
+   },
+   {
+    "name": "Veg Fried Rice · Half",
+    "price": "$70.00"
+   },
+   {
+    "name": "Gobi Manchurian · Full",
+    "price": "$140.00"
+   },
+   {
+    "name": "Gobi Manchurian · Half",
+    "price": "$70.00"
+   },
+   {
+    "name": "Paneer Chili · Full",
+    "price": "$150.00"
+   },
+   {
+    "name": "Paneer Chili · Half",
+    "price": "$70.00"
+   }
+  ]
+ },
+ {
+  "id": "drinks",
+  "title": "Drinks",
+  "intro": "",
+  "items": [
+   {
+    "name": "Mango Lassi",
+    "price": "$6.99",
+    "veg": true,
+    "photo": "mango-lassi"
+   },
+   {
+    "name": "Fresh Sweet Lime Soda",
+    "price": "$4.99",
+    "veg": true,
+    "photo": "fresh-sweet-lime-soda"
+   },
+   {
+    "name": "Coke, Sprite or Fanta",
+    "price": "$2.99",
+    "note": "Can"
+   },
+   {
+    "name": "Ginger Tea",
+    "price": "$2.99"
+   }
+  ]
+ }
+]
